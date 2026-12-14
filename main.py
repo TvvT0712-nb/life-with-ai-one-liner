@@ -87,7 +87,7 @@ def score(scores):
 
 
 def choose():
-    """Return the highest-scored candidate line."""
+    """Return the candidate the weighted brief ranks first overall."""
     return max(CANDIDATES, key=lambda c: score(c[1]))[0]
 
 
